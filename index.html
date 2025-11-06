@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Biglietto</title>
+</head>
+
+<body>
+
+
+
+
+
+
+    <div class="form container">
+        <form class="row mt-5">
+            <div class="col">
+                <label class="form-name" for="name">
+                    Nome e cognome
+                </label>
+                <input class="form-control" type="text" id="name">
+            </div>
+            <div class="col">
+                <label class="form-km" for="km">
+                    Km da percorrere
+                </label>
+                <input class="form-control" type="number" id="km">
+            </div>
+            <div class="col">
+                <label class="form-age" for="age">
+                    Fascia d'età
+                </label>
+                <select class="" name="" id="age">
+                    <option value="underage">
+                        Minorenne (0-17)
+                    </option>
+                    <option value="adult">
+                        Adulto (18-64)
+                    </option>
+                    <option value="elder">
+                        Anziano (65+)
+                    </option>
+                </select>
+            </div>
+            <div class="col">
+                <button class="btn btn-primary" type="submit">
+                    Genera
+                </button>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
